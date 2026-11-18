@@ -1,2 +1,2 @@
 # visao-rgbd-lab
-Conjunto dos códigos utilizados no estudo pessoal sobre visão computacional
+Conjunto dos códigos utilizados no estudo para a IC sobre visão computacional
