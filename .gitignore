@@ -1,0 +1,8 @@
+# Ignora o dataset pesado da TUM
+rgbd_dataset_freiburg1_desk/
+
+# Ignora ambientes virtuais e cache do Python
+venv/
+.venv/
+__pycache__/
+*.pyc
