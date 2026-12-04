@@ -55,17 +55,6 @@ for caminho_r,caminho_d in dicionario.items():
     if not vis.poll_events():
         break
 
-
-    #cv2.imshow("Filminho dos dados", imagem_depth)
-    #cv2.imshow("Filminho das imagens", imagem_rgb)
-    # teste no terminal para ver se tá tudo certinho
-    #print(f"Tipo de dado: {imagem_depth.dtype}")
-    #print(f"Distância mínima (raw): {imagem_depth.min()} | Máxima (raw): {imagem_depth.max()}")
-    #cv2.waitKey(33)
-
-
-
-#cv2.waitKey(0)
 cv2.destroyAllWindows()
 vis.destroy_window()
 
